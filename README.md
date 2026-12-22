@@ -25,16 +25,6 @@ wheelie droid/
 
 The printed-part STLs in `cad/stl/` are already in print orientation, so they load into the slicer ready to print with no supports.
 
-### Re-exporting after a design change
-
-With the `droid` design open in Fusion, go to Utilities > Add-Ins > Scripts and Add-Ins, click **+** next to My Scripts, pick `cad/scripts/ExportAll`, then click Run. It rewrites:
-
-- `cad/stl/`: the 9 printed parts, rotated into print orientation and placed on the bed
-- `cad/f3d/` and `cad/Wheelie_Droid_assembly.f3d`: the printed parts and the full assembly with the REF parts
-- `docs/images/droid_*.png` and `docs/images/parts/`: the overview and part pictures
-
-It doesn't change or save the design. `docs/images/ports_labeled.png` has hand-placed labels, so the script leaves it alone.
-
 ## Parts list
 
 ### Printed parts
