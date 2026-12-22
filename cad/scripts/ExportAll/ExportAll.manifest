@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "",
+  "description": {
+    "": "Re-exports the wheelie droid STLs (print orientation), f3d files and README pictures"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "",
+  "description": {
+    "": "Saves a picture of each printed part (cad/f3d) to docs/images/parts for the README"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

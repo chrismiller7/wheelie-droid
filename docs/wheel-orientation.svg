@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 660" width="640" height="660" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><linearGradient id="roller" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a7f88"/><stop offset="0.45" stop-color="#3a3d43"/><stop offset="1" stop-color="#1b1c20"/></linearGradient><marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b6cb0"/></marker></defs>
+<rect width="640" height="660" fill="#f7fafc"/>
+<text x="320" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1a202c">Mecanum wheel orientation</text>
+<text x="320" y="62" text-anchor="middle" font-size="13" fill="#4a5568">Seen from above: the rollers on top of the wheels form an X</text>
+<rect x="225" y="150" width="190" height="360" rx="14" fill="#f0a050" stroke="#a8611d" stroke-width="2"/>
+<path d="M320 300 V205" stroke="#2b6cb0" stroke-width="4" fill="none" marker-end="url(#arr)"/>
+<text x="320" y="330" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">FRONT</text>
+<rect x="198" y="174" width="27" height="12" fill="#9aa3ad" stroke="#6b7480"/>
+<rect x="415" y="174" width="27" height="12" fill="#9aa3ad" stroke="#6b7480"/>
+<rect x="198" y="474" width="27" height="12" fill="#9aa3ad" stroke="#6b7480"/>
+<rect x="415" y="474" width="27" height="12" fill="#9aa3ad" stroke="#6b7480"/>
+<path d="M170 180 L470 480 M470 180 L170 480" stroke="#2b6cb0" stroke-width="2" stroke-dasharray="7 6" opacity="0.55"/>
+<clipPath id="w0"><rect x="142" y="118" width="56" height="124" rx="12"/></clipPath>
+<rect x="142" y="118" width="56" height="124" rx="12" fill="#15161a"/>
+<g clip-path="url(#w0)">
+<rect x="122" y="54.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 61)"/>
+<rect x="122" y="71.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 78)"/>
+<rect x="122" y="88.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 95)"/>
+<rect x="122" y="105.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 112)"/>
+<rect x="122" y="122.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 129)"/>
+<rect x="122" y="139.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 146)"/>
+<rect x="122" y="156.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 163)"/>
+<rect x="122" y="173.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 180)"/>
+<rect x="122" y="190.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 197)"/>
+<rect x="122" y="207.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 214)"/>
+<rect x="122" y="224.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 231)"/>
+<rect x="122" y="241.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 248)"/>
+<rect x="122" y="258.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 265)"/>
+<rect x="122" y="275.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 282)"/>
+<rect x="122" y="292.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 170 299)"/>
+</g>
+<rect x="142" y="118" width="56" height="124" rx="12" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="128" y="172" text-anchor="end" font-size="15" font-weight="700" fill="#1a202c">Front left</text>
+<text x="128" y="192" text-anchor="end" font-size="13" fill="#4a5568">Port M1</text>
+<rect x="58" y="202" width="70" height="24" rx="12" fill="#2f855a"/>
+<text x="93" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Type A</text>
+<clipPath id="w1"><rect x="442" y="118" width="56" height="124" rx="12"/></clipPath>
+<rect x="442" y="118" width="56" height="124" rx="12" fill="#15161a"/>
+<g clip-path="url(#w1)">
+<rect x="422" y="54.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 61)"/>
+<rect x="422" y="71.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 78)"/>
+<rect x="422" y="88.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 95)"/>
+<rect x="422" y="105.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 112)"/>
+<rect x="422" y="122.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 129)"/>
+<rect x="422" y="139.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 146)"/>
+<rect x="422" y="156.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 163)"/>
+<rect x="422" y="173.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 180)"/>
+<rect x="422" y="190.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 197)"/>
+<rect x="422" y="207.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 214)"/>
+<rect x="422" y="224.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 231)"/>
+<rect x="422" y="241.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 248)"/>
+<rect x="422" y="258.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 265)"/>
+<rect x="422" y="275.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 282)"/>
+<rect x="422" y="292.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 470 299)"/>
+</g>
+<rect x="442" y="118" width="56" height="124" rx="12" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="512" y="172" text-anchor="start" font-size="15" font-weight="700" fill="#1a202c">Front right</text>
+<text x="512" y="192" text-anchor="start" font-size="13" fill="#4a5568">Port M2</text>
+<rect x="512" y="202" width="70" height="24" rx="12" fill="#805ad5"/>
+<text x="547" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Type B</text>
+<clipPath id="w2"><rect x="142" y="418" width="56" height="124" rx="12"/></clipPath>
+<rect x="142" y="418" width="56" height="124" rx="12" fill="#15161a"/>
+<g clip-path="url(#w2)">
+<rect x="122" y="354.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 361)"/>
+<rect x="122" y="371.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 378)"/>
+<rect x="122" y="388.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 395)"/>
+<rect x="122" y="405.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 412)"/>
+<rect x="122" y="422.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 429)"/>
+<rect x="122" y="439.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 446)"/>
+<rect x="122" y="456.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 463)"/>
+<rect x="122" y="473.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 480)"/>
+<rect x="122" y="490.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 497)"/>
+<rect x="122" y="507.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 514)"/>
+<rect x="122" y="524.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 531)"/>
+<rect x="122" y="541.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 548)"/>
+<rect x="122" y="558.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 565)"/>
+<rect x="122" y="575.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 582)"/>
+<rect x="122" y="592.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(-45 170 599)"/>
+</g>
+<rect x="142" y="418" width="56" height="124" rx="12" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="128" y="472" text-anchor="end" font-size="15" font-weight="700" fill="#1a202c">Rear left</text>
+<text x="128" y="492" text-anchor="end" font-size="13" fill="#4a5568">Port M4</text>
+<rect x="58" y="502" width="70" height="24" rx="12" fill="#805ad5"/>
+<text x="93" y="519" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Type B</text>
+<clipPath id="w3"><rect x="442" y="418" width="56" height="124" rx="12"/></clipPath>
+<rect x="442" y="418" width="56" height="124" rx="12" fill="#15161a"/>
+<g clip-path="url(#w3)">
+<rect x="422" y="354.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 361)"/>
+<rect x="422" y="371.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 378)"/>
+<rect x="422" y="388.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 395)"/>
+<rect x="422" y="405.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 412)"/>
+<rect x="422" y="422.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 429)"/>
+<rect x="422" y="439.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 446)"/>
+<rect x="422" y="456.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 463)"/>
+<rect x="422" y="473.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 480)"/>
+<rect x="422" y="490.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 497)"/>
+<rect x="422" y="507.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 514)"/>
+<rect x="422" y="524.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 531)"/>
+<rect x="422" y="541.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 548)"/>
+<rect x="422" y="558.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 565)"/>
+<rect x="422" y="575.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 582)"/>
+<rect x="422" y="592.5" width="96" height="13" rx="6.5" fill="url(#roller)" stroke="#0b0b0d" transform="rotate(45 470 599)"/>
+</g>
+<rect x="442" y="418" width="56" height="124" rx="12" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="512" y="472" text-anchor="start" font-size="15" font-weight="700" fill="#1a202c">Rear right</text>
+<text x="512" y="492" text-anchor="start" font-size="13" fill="#4a5568">Port M3</text>
+<rect x="512" y="502" width="70" height="24" rx="12" fill="#2f855a"/>
+<text x="547" y="519" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Type A</text>
+<rect x="40" y="565" width="560" height="78" rx="8" fill="#fff" stroke="#cbd5e0"/>
+<text x="58" y="590" font-size="13" fill="#2d3748"><tspan font-weight="700" fill="#2f855a">Type A</tspan> on front left and rear right; <tspan font-weight="700" fill="#805ad5">Type B</tspan> on front right and rear left.</text>
+<text x="58" y="610" font-size="13" fill="#2d3748">Check the rollers on the top of each wheel, not the ones touching the floor.</text>
+<text x="58" y="630" font-size="13" fill="#2d3748">If the droid strafes the wrong way, flip STRAFE_REVERSED in main.cpp.</text>
+</svg>
