@@ -2,6 +2,8 @@
 
 A small Star Wars–style droid on four mecanum wheels. It drives in any direction and turns its head toward wherever it's going. It's controlled by a FlySky transmitter and runs on an Arduino UNO R4 Minima with an L293D motor shield.
 
+The printable parts are also on Thingiverse: [Wheelie Droid](https://www.thingiverse.com/thing:7457065).
+
 ![Wheelie Droid, front-right view](docs/images/droid_iso_front_right.png)
 
 ## Repository layout
