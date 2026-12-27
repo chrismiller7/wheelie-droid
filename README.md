@@ -16,6 +16,7 @@ wheelie droid/
 ├── src/main.cpp          Firmware: iBus input, mecanum mixing, head servo
 ├── docs/
 │   ├── wiring-diagram.svg           Wiring diagram
+│   ├── transmitter-controls.svg     Transmitter stick controls
 │   ├── images/                      Photos and renders of the droid; images/parts/ has each printed part
 │   └── parts/                       Pictures of the electronics
 └── cad/
@@ -94,6 +95,10 @@ The rear-leg centre-rib holes are 2.6 mm (sized for M3). If the smaller TT screw
 ## Wiring
 
 ![Wiring diagram: Arduino UNO R4 Minima with L293D shield, four TT motors, MG90S head servo, FS-iA6B receiver and 12 V battery](docs/wiring-diagram.svg)
+
+## Controls
+
+![FlySky FS-i6 stick controls: right stick up and down drives forward and backward, right stick left and right slides left and right, left stick left and right rotates the droid](docs/transmitter-controls.svg)
 
 ## Wheel orientation
 
