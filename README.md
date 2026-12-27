@@ -6,7 +6,7 @@ The printable parts are also on [Thingiverse: Wheelie Droid](https://www.thingiv
 
 ![Wheelie Droid, 3D printed and assembled, front view](docs/images/front.jpg)
 
-[▶ Watch the demo video](docs/demo.mp4)
+https://github.com/user-attachments/assets/dab9e2c2-30f0-4e82-88b5-a279fafd9cc1
 
 ## Repository layout
 
